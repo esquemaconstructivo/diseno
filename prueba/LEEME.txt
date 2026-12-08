@@ -1,2 +1,0 @@
-Versión de prueba (v52: líneas finas, tensión al inicio, memoria opcional, circuitos en tarjetas y burbujas de qué sigue). No es la versión oficial.
-Se borra cuando se apruebe o se descarte.
