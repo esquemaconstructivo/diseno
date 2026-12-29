@@ -18,7 +18,7 @@ Solo esa dirección es la oficial. Si encuentras la herramienta en otro sitio, p
 Huella SHA-256 de `index.html` publicada:
 
 ```
-02e3a468a6501abec7bd35b86537abf385f7c8c32c1e94f4c326a47e87078957
+0aa1af376b38bc83fd675439f5c3829c2f43f614091e478089aed10ad087e14f
 ```
 
 - Windows (PowerShell): `Get-FileHash index.html -Algorithm SHA256`
